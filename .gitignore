@@ -1,0 +1,19 @@
+# Excel temp/lock files
+~$*
+
+# Built artifacts (build with build_xlsm.ps1 / CreateEditorWorkbook.vbs / INSTALL.vbs)
+*.xlsm
+*.xlam
+*.xlsx
+
+# Userform binaries exported alongside .frm (not needed; forms are rebuilt on import)
+*.frx
+
+# Windows noise
+Thumbs.db
+Desktop.ini
+
+# Scratch
+screenshots/
+*.bak
+*.tmp
